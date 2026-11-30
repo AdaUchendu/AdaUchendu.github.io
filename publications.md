@@ -5,7 +5,10 @@ title: Publications
 See full Publication list on [Google Scholar](https://scholar.google.ae/citations?user=A4be1l4AAAAJ&hl=en) and [DBLP](https://dblp.uni-trier.de/pid/244/0488.html).
 
 # PrePrints #
-- 
+
+- [TopoSteer: Topological Layer Selection for Activation Steering in LLMs]() <br>
+Tuc Nguyen, Marcos Gutiérrez-del-Pozo, Eduardo Paluzo-Hidalgo, Yifan Hu, Adaku Uchendu, Thai Le
+ArXiv, November 2026
 
 
   
